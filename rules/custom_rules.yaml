@@ -1,0 +1,10 @@
+rules:
+  - name: "Internal Project Codes"
+    entity_type: "PROJECT_CODE"
+    regex: 'PROJ-[0-9]{3,4}'
+    score: 0.9
+
+  - name: "Employee IDs"
+    entity_type: "EMP_ID"
+    regex: 'EMP[A-Z]{2}[0-9]{4}'
+    score: 0.9
